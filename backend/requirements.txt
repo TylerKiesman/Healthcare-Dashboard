@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+asyncpg
+alembic
+psycopg2-binary
+pytest
+pytest-asyncio
+httpx
+bcrypt==4.0.1
+passlib[bcrypt]
+pandas
