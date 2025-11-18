@@ -116,13 +116,6 @@ Pass credentials via the `Authorization` header:
 curl -u 'username:password' http://localhost:8001/physicians
 ```
 
-Or using the `Authorization` header directly:
-
-```bash
-AUTH=$(printf '%s' 'username:password' | base64)
-```bash
-curl -u 'username:password' http://localhost:8000/physicians
-```
 ### Physicians
 
 #### GET `/physicians`
